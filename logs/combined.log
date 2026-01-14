@@ -1,0 +1,6 @@
+{"level":"info","message":"Сервис запущен на порту 3000","service":"person-service","timestamp":"2026-01-14 23:41:19"}
+{"level":"info","message":"URL для получения данных: https://someexample.com/person","service":"person-service","timestamp":"2026-01-14 23:41:19"}
+{"level":"info","message":"Завершение работы сервиса...","service":"person-service","timestamp":"2026-01-14 23:41:24"}
+{"level":"info","message":"Сервис запущен на порту 3000","service":"person-service","timestamp":"2026-01-14 23:42:07"}
+{"level":"info","message":"URL для получения данных: https://someexample.com/person","service":"person-service","timestamp":"2026-01-14 23:42:07"}
+{"level":"info","message":"Завершение работы сервиса...","service":"person-service","timestamp":"2026-01-14 23:42:33"}

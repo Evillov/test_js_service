@@ -1,0 +1,6 @@
+PORT=3000
+PERSON_URL=https://someexample.com/person
+HTTP_TIMEOUT=5000
+LOG_LEVEL=info
+MAX_RETRIES=3
+NODE_ENV=development
